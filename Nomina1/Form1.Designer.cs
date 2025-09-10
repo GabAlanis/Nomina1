@@ -87,7 +87,7 @@
             this.Horas,
             this.Horas_Extra,
             this.Doble_Turno});
-            this.dgvNomina.Location = new System.Drawing.Point(0, 36);
+            this.dgvNomina.Location = new System.Drawing.Point(12, 36);
             this.dgvNomina.Name = "dgvNomina";
             this.dgvNomina.RowHeadersWidth = 62;
             this.dgvNomina.RowTemplate.Height = 28;
